@@ -14,7 +14,7 @@ function createTable() {
 
 	for (let i=0; i<rn; i++) {
 		const row = document.createElement("tr");
-		for (let j=0; j<cn; j++) {
+		for (let j=0; j<=cn; j++) {
 			const cell = document.createElement("td");
 			cell.textContent = `Row-${i} Column-${j}`;
 
